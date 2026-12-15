@@ -62,7 +62,7 @@
          "last_updated":"1751252089"
       },
       "08":{
-         "title":"Let's Look Together.",
+         "title":"Let's look together.",
          "volume":"2",
          "groups":{
             "Sappho Scans":"/proxy/api/imgur/chapter/C6rQFqV/"
@@ -70,7 +70,7 @@
          "last_updated":"1788229640"
       },
       "09":{
-         "title":"I Can't Control Myself.",
+         "title":"I can't control myself.",
          "volume":"2",
          "groups":{
             "Sappho Scans":"/proxy/api/imgur/chapter/chD0QKP/"
@@ -78,12 +78,20 @@
          "last_updated":"1794785386"
       },
       "10":{
-         "title":"But I Didn't Want to Bother You.",
+         "title":"But I didn't want to bother you.",
          "volume":"2",
          "groups":{
             "Sappho Scans":"/proxy/api/imgur/chapter/FB1OCaD/"
          },
          "last_updated":"1794785386"
+      },
+      "11":{
+         "title":"That's so unfair.",
+         "volume":"2",
+         "groups":{
+            "Sappho Scans":"/proxy/api/imgur/chapter/4wjCwfg/"
+         },
+         "last_updated":"1797306242"
       }
    }
 }
